@@ -339,5 +339,4 @@ MIT License -- see [LICENSE](LICENSE)
 ---
 
 <p align="center">
-  Built by <a href="https://github.com/INFINITY1506">INFINITY1506</a>
-</p>
+  Built by AZIZ SHAKIR
